@@ -1,12 +1,6 @@
 import csv
 from datetime import datetime
 
-# ==============================================
-# CodeAlpha Python Internship
-# Task 2 - Stock Portfolio Tracker
-# ==============================================
-
-# Hardcoded stock prices (USD)
 STOCK_PRICES = {
     "AAPL": 180,
     "TSLA": 250,
@@ -85,7 +79,6 @@ def calculate_portfolio(portfolio):
 
     return report, total_shares, total_investment
 
-
 def display_report(report, total_shares, total_investment):
 
     print("\n" + "=" * 60)
@@ -108,7 +101,6 @@ def display_report(report, total_shares, total_investment):
     print(f"Total Shares     : {total_shares}")
     print(f"Total Investment : ${total_investment}")
     print("=" * 60)
-
 
 def save_to_csv(report, total_shares, total_investment):
 
